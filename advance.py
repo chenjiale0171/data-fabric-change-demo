@@ -22,6 +22,7 @@ def package(revision, count, humidity, fahrenheit):
                column('air_temperature', 'REAL', '采集时的环境空气温度', unit=unit)]
     if humidity:
         metrics.append(column('humidity_pct', 'REAL', '环境空气相对湿度', unit='%'))
+    metrics.append(column('wind_speed_ms', 'REAL', '采集时的环境风速', unit='m/s'))
     rows = []
     for index in range(count):
         temp = 13.0 + index % 17 * .35
@@ -30,6 +31,7 @@ def package(revision, count, humidity, fahrenheit):
                'air_temperature': round(temp * 9 / 5 + 32 if fahrenheit else temp, 2)}
         if humidity:
             row['humidity_pct'] = 48.0 + index % 29
+        row['wind_speed_ms'] = round(1.4 + (index % 11) * .25, 2)
         rows.append(row)
     return {'format': 'data-fabric-tabular/v1', 'revision': revision, 'synthetic': True,
             'sequence': {'count': count, 'humidity': humidity, 'fahrenheit': fahrenheit},
