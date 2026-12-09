@@ -76,7 +76,7 @@
           "unit": "%"
         },
         {
-          "name": "wind_speed_ms",
+          "name": "wind_speed",
           "type": "REAL",
           "definition": "采集时的环境风速",
           "key": false,
