@@ -69,13 +69,6 @@
           "unit": "°F"
         },
         {
-          "name": "humidity_pct",
-          "type": "REAL",
-          "definition": "环境空气相对湿度",
-          "key": false,
-          "unit": "%"
-        },
-        {
           "name": "wind_speed_ms",
           "type": "REAL",
           "definition": "采集时的环境风速",
