@@ -1,0 +1,203 @@
+{
+  "format": "data-fabric-tabular/v1",
+  "revision": 1,
+  "synthetic": true,
+  "sequence": {
+    "count": 20,
+    "humidity": false,
+    "fahrenheit": false
+  },
+  "tables": {
+    "stations": {
+      "label": "环境监测站点",
+      "rows": [
+        {
+          "station_id": "ST-01",
+          "region": "北区"
+        },
+        {
+          "station_id": "ST-02",
+          "region": "南区"
+        }
+      ],
+      "columns": [
+        {
+          "name": "station_id",
+          "type": "TEXT",
+          "definition": "环境监测站点编号",
+          "key": true,
+          "unit": ""
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "definition": "站点所在区域",
+          "key": false,
+          "unit": ""
+        }
+      ]
+    },
+    "observations": {
+      "label": "环境温度观测",
+      "columns": [
+        {
+          "name": "observation_id",
+          "type": "TEXT",
+          "definition": "合成观测记录的唯一编号",
+          "key": true,
+          "unit": ""
+        },
+        {
+          "name": "station_id",
+          "type": "TEXT",
+          "definition": "采集本记录的站点编号",
+          "key": false,
+          "unit": ""
+        },
+        {
+          "name": "sample_day",
+          "type": "TEXT",
+          "definition": "观测日期，格式为 YYYY-MM-DD",
+          "key": false,
+          "unit": ""
+        },
+        {
+          "name": "air_temperature",
+          "type": "REAL",
+          "definition": "采集时的环境空气温度",
+          "key": false,
+          "unit": "°C"
+        }
+      ],
+      "rows": [
+        {
+          "observation_id": "OBS-0001",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-09",
+          "air_temperature": 13.0
+        },
+        {
+          "observation_id": "OBS-0002",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-09",
+          "air_temperature": 13.35
+        },
+        {
+          "observation_id": "OBS-0003",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-09",
+          "air_temperature": 13.7
+        },
+        {
+          "observation_id": "OBS-0004",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-09",
+          "air_temperature": 14.05
+        },
+        {
+          "observation_id": "OBS-0005",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-09",
+          "air_temperature": 14.4
+        },
+        {
+          "observation_id": "OBS-0006",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-09",
+          "air_temperature": 14.75
+        },
+        {
+          "observation_id": "OBS-0007",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-09",
+          "air_temperature": 15.1
+        },
+        {
+          "observation_id": "OBS-0008",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-09",
+          "air_temperature": 15.45
+        },
+        {
+          "observation_id": "OBS-0009",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-09",
+          "air_temperature": 15.8
+        },
+        {
+          "observation_id": "OBS-0010",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-09",
+          "air_temperature": 16.15
+        },
+        {
+          "observation_id": "OBS-0011",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-10",
+          "air_temperature": 16.5
+        },
+        {
+          "observation_id": "OBS-0012",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-10",
+          "air_temperature": 16.85
+        },
+        {
+          "observation_id": "OBS-0013",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-10",
+          "air_temperature": 17.2
+        },
+        {
+          "observation_id": "OBS-0014",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-10",
+          "air_temperature": 17.55
+        },
+        {
+          "observation_id": "OBS-0015",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-10",
+          "air_temperature": 17.9
+        },
+        {
+          "observation_id": "OBS-0016",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-10",
+          "air_temperature": 18.25
+        },
+        {
+          "observation_id": "OBS-0017",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-10",
+          "air_temperature": 18.6
+        },
+        {
+          "observation_id": "OBS-0018",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-10",
+          "air_temperature": 13.0
+        },
+        {
+          "observation_id": "OBS-0019",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-10",
+          "air_temperature": 13.35
+        },
+        {
+          "observation_id": "OBS-0020",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-10",
+          "air_temperature": 13.7
+        }
+      ],
+      "foreign_keys": [
+        {
+          "from": "station_id",
+          "table": "stations",
+          "to": "station_id"
+        }
+      ]
+    }
+  }
+}
