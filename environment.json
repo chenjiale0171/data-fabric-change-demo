@@ -1,9 +1,9 @@
 {
   "format": "data-fabric-tabular/v1",
-  "revision": 12,
+  "revision": 13,
   "synthetic": true,
   "sequence": {
-    "count": 30,
+    "count": 20,
     "humidity": false,
     "fahrenheit": false
   },
@@ -216,76 +216,6 @@
           "sample_day": "2026-12-10",
           "air_temperature": 13.7,
           "wind_speed_ms": 3.4
-        },
-        {
-          "observation_id": "OBS-0021",
-          "station_id": "ST-01",
-          "sample_day": "2026-12-11",
-          "air_temperature": 14.05,
-          "wind_speed_ms": 3.65
-        },
-        {
-          "observation_id": "OBS-0022",
-          "station_id": "ST-02",
-          "sample_day": "2026-12-11",
-          "air_temperature": 14.4,
-          "wind_speed_ms": 3.9
-        },
-        {
-          "observation_id": "OBS-0023",
-          "station_id": "ST-01",
-          "sample_day": "2026-12-11",
-          "air_temperature": 14.75,
-          "wind_speed_ms": 1.4
-        },
-        {
-          "observation_id": "OBS-0024",
-          "station_id": "ST-02",
-          "sample_day": "2026-12-11",
-          "air_temperature": 15.1,
-          "wind_speed_ms": 1.65
-        },
-        {
-          "observation_id": "OBS-0025",
-          "station_id": "ST-01",
-          "sample_day": "2026-12-11",
-          "air_temperature": 15.45,
-          "wind_speed_ms": 1.9
-        },
-        {
-          "observation_id": "OBS-0026",
-          "station_id": "ST-02",
-          "sample_day": "2026-12-11",
-          "air_temperature": 15.8,
-          "wind_speed_ms": 2.15
-        },
-        {
-          "observation_id": "OBS-0027",
-          "station_id": "ST-01",
-          "sample_day": "2026-12-11",
-          "air_temperature": 16.15,
-          "wind_speed_ms": 2.4
-        },
-        {
-          "observation_id": "OBS-0028",
-          "station_id": "ST-02",
-          "sample_day": "2026-12-11",
-          "air_temperature": 16.5,
-          "wind_speed_ms": 2.65
-        },
-        {
-          "observation_id": "OBS-0029",
-          "station_id": "ST-01",
-          "sample_day": "2026-12-11",
-          "air_temperature": 16.85,
-          "wind_speed_ms": 2.9
-        },
-        {
-          "observation_id": "OBS-0030",
-          "station_id": "ST-02",
-          "sample_day": "2026-12-11",
-          "air_temperature": 17.2,
-          "wind_speed_ms": 3.15
         }
       ],
       "foreign_keys": [
