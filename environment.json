@@ -48,7 +48,7 @@
           "unit": ""
         },
         {
-          "name": "station_id",
+          "name": "stationid",
           "type": "TEXT",
           "definition": "采集本记录的站点编号",
           "key": false,
