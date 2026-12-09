@@ -22,7 +22,7 @@
       ],
       "columns": [
         {
-          "name": "station-id",
+          "name": "stationid",
           "type": "TEXT",
           "definition": "环境监测站点编号",
           "key": true,
