@@ -1,9 +1,9 @@
 {
   "format": "data-fabric-tabular/v1",
-  "revision": 24,
+  "revision": 25,
   "synthetic": true,
   "sequence": {
-    "count": 30,
+    "count": 40,
     "humidity": true,
     "fahrenheit": true
   },
@@ -323,6 +323,86 @@
           "air_temperature": 62.96,
           "humidity_pct": 48.0,
           "wind_speed_ms": 3.15
+        },
+        {
+          "observation_id": "OBS-0031",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-12",
+          "air_temperature": 63.59,
+          "humidity_pct": 49.0,
+          "wind_speed_ms": 3.4
+        },
+        {
+          "observation_id": "OBS-0032",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-12",
+          "air_temperature": 64.22,
+          "humidity_pct": 50.0,
+          "wind_speed_ms": 3.65
+        },
+        {
+          "observation_id": "OBS-0033",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-12",
+          "air_temperature": 64.85,
+          "humidity_pct": 51.0,
+          "wind_speed_ms": 3.9
+        },
+        {
+          "observation_id": "OBS-0034",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-12",
+          "air_temperature": 65.48,
+          "humidity_pct": 52.0,
+          "wind_speed_ms": 1.4
+        },
+        {
+          "observation_id": "OBS-0035",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-12",
+          "air_temperature": 55.4,
+          "humidity_pct": 53.0,
+          "wind_speed_ms": 1.65
+        },
+        {
+          "observation_id": "OBS-0036",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-12",
+          "air_temperature": 56.03,
+          "humidity_pct": 54.0,
+          "wind_speed_ms": 1.9
+        },
+        {
+          "observation_id": "OBS-0037",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-12",
+          "air_temperature": 56.66,
+          "humidity_pct": 55.0,
+          "wind_speed_ms": 2.15
+        },
+        {
+          "observation_id": "OBS-0038",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-12",
+          "air_temperature": 57.29,
+          "humidity_pct": 56.0,
+          "wind_speed_ms": 2.4
+        },
+        {
+          "observation_id": "OBS-0039",
+          "station_id": "ST-01",
+          "sample_day": "2026-12-12",
+          "air_temperature": 57.92,
+          "humidity_pct": 57.0,
+          "wind_speed_ms": 2.65
+        },
+        {
+          "observation_id": "OBS-0040",
+          "station_id": "ST-02",
+          "sample_day": "2026-12-12",
+          "air_temperature": 58.55,
+          "humidity_pct": 58.0,
+          "wind_speed_ms": 2.9
         }
       ],
       "foreign_keys": [
