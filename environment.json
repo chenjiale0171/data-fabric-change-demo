@@ -9,7 +9,7 @@
   },
   "tables": {
     "stations": {
-      "label": "环境监测站点",
+      "label": "环境站点",
       "rows": [
         {
           "station_id": "ST-01",
