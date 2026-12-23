@@ -38,7 +38,7 @@
       ]
     },
     "observations": {
-      "label": "环境温度观测",
+      "label": "温度观测",
       "columns": [
         {
           "name": "observation_id",
